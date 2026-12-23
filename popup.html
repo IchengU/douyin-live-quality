@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>清跃 · 直播画质</title>
+<link rel="stylesheet" href="popup.css">
+<header><img src="48.png" width="36" height="36" alt=""><h1>清跃</h1><span>直播画质助手</span><small>v1.2</small></header>
+<main>
+<label class="row hero"><div><strong>自动切换画质</strong><p id="mode">进入直播间时自动选择</p></div><input type="checkbox" id="enabled" role="switch" disabled></label>
+<fieldset disabled>
+<label for="quality">首选画质</label>
+<select id="quality">
+<option value="best">最高可用画质</option>
+<option>4K</option><option>2K</option><option>原画</option><option>蓝光</option><option>超清</option><option>高清</option><option>标清</option><option>流畅</option>
+</select>
+<p id="hint"></p>
+<label class="row"><div>显示画质提示<p>选定后短暂显示当前画质</p></div><input type="checkbox" id="notify" role="switch"></label>
+</fieldset>
+</main>
+<footer><span id="status" role="status">正在读取设置…</span><button disabled>恢复默认</button></footer>
+<script src="popup.js"></script>
+</html>

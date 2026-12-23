@@ -1,2 +1,31 @@
-{"manifest_version":3,"name":"清跃 · 抖音直播最高画质助手","version":"1.1.1","description":"进入抖音直播间时，自动选择播放器菜单中最高的可用画质。非官方扩展。","icons":{"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},"content_scripts":[{"matches":["https://live.douyin.com/*"],"js":["quality.js"]}]}
-
+{
+  "manifest_version": 3,
+  "name": "清跃 · 抖音直播最高画质助手",
+  "version": "1.2.0",
+  "description": "进入抖音直播间时选择最高可用画质或指定档位，可暂停切换和关闭提示。非官方扩展。",
+  "icons": {
+    "16": "16.png",
+    "32": "32.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://live.douyin.com/*",
+        "https://www.douyin.com/follow/live/*",
+        "https://douyin.com/follow/live/*"
+      ],
+      "js": [
+        "quality.js"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "清跃 · 画质设置"
+  },
+  "permissions": [
+    "storage"
+  ]
+}
